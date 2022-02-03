@@ -16,3 +16,4 @@
 package io.axoniq.demo.hotel.inventory.command.web.api
 
 data class RoomRequestData(val roomNumber: Int, val description: String)
+data class RoomOverviewData(val id: String, val roomNumber: Int, val description: String, val addedToInventory: Boolean, val addedToBooking: Boolean)
